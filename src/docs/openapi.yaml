@@ -1,0 +1,97 @@
+openapi: 3.0.3
+info:
+  title: Vivotal Fitbit API
+  version: 1.0.0
+servers:
+  - url: http://localhost:3000
+paths:
+  /auth/login-demo:
+    post:
+      summary: Set a demo cookie user
+      responses:
+        '200': { description: ok }
+  /auth/status:
+    get:
+      summary: Check auth cookie
+      responses:
+        '200': { description: ok }
+        '401': { description: not logged in }
+  /auth/fitbit:
+    get:
+      summary: Start Fitbit OAuth
+      responses:
+        '302': { description: Redirects to Fitbit }
+  /auth/fitbit/linked:
+    get:
+      summary: Check if Fitbit linked
+      responses:
+        '200': { description: ok }
+        '401': { description: not logged in }
+  /api/profile:
+    get:
+      summary: Fitbit profile
+      responses:
+        '200': { description: ok }
+        '401': { description: not logged in }
+  /api/activity/daily:
+    get:
+      summary: Activity summary for a date
+      parameters:
+        - in: query
+          name: date
+          schema: { type: string, example: 2025-11-11 }
+      responses:
+        '200': { description: ok }
+  /api/heartrate:
+    get:
+      summary: Heart rate zones summary
+      parameters:
+        - in: query
+          name: date
+          schema: { type: string, example: 2025-11-11 }
+      responses:
+        '200': { description: ok }
+  /api/heartrate/intraday:
+    get:
+      summary: Intraday HR (may need special Fitbit approval)
+      parameters:
+        - in: query
+          name: date
+          schema: { type: string, example: 2025-11-11 }
+      responses:
+        '200': { description: ok }
+  /api/spo2:
+    get:
+      summary: SpO2 daily (sleep window)
+      parameters:
+        - in: query
+          name: date
+          schema: { type: string, example: 2025-11-11 }
+      responses:
+        '200': { description: ok }
+  /api/breathing-rate:
+    get:
+      summary: Breathing rate (main sleep)
+      parameters:
+        - in: query
+          name: date
+          schema: { type: string, example: 2025-11-11 }
+      responses:
+        '200': { description: ok }
+  /api/temperature/skin:
+    get:
+      summary: Skin temperature (relative)
+      parameters:
+        - in: query
+          name: date
+          schema: { type: string, example: 2025-11-11 }
+      responses:
+        '200': { description: ok }
+components:
+  securitySchemes:
+    cookieAuth:
+      type: apiKey
+      in: cookie
+      name: uid
+security:
+  - cookieAuth: []

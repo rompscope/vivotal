@@ -1,0 +1,143 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id          String   @id @default(cuid())
+  email       String?  @unique
+  displayName String?
+  gender      String?
+  age         Int?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  fitbit      FitbitAccount?
+  activity    DailyActivitySummary[]
+  hrZones     HeartRateZoneSummary[]
+  hrIntraday  HeartRateIntradaySample[]
+  sleep       SleepSummary[]
+  spo2        SpO2Daily[]
+  respiratory RespiratoryRateDaily[]
+  skinTemp    SkinTempDaily[]
+}
+
+model FitbitAccount {
+  id           String   @id @default(cuid())
+  userId       String   @unique
+  user         User     @relation(fields: [userId], references: [id])
+
+  fitbitUserId String   @unique
+  scope        String?
+
+  accessToken  String
+  refreshToken String
+  tokenType    String?
+  expiresAt    DateTime
+
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model DailyActivitySummary {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id])
+  date        DateTime
+  steps       Int      @default(0)
+  caloriesOut Int      @default(0)
+  floors      Int      @default(0)
+  azmTotalMin Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@unique([userId, date])
+  @@index([userId, date])
+}
+
+model HeartRateZoneSummary {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id])
+  date       DateTime
+  zoneName   String
+  minBpm     Int?
+  maxBpm     Int?
+  minutes    Int      @default(0)
+  restingBpm Int?
+  createdAt  DateTime @default(now())
+
+  @@unique([userId, date, zoneName])
+  @@index([userId, date])
+}
+
+model HeartRateIntradaySample {
+  id     String   @id @default(cuid())
+  userId String
+  user   User     @relation(fields: [userId], references: [id])
+  ts     DateTime
+  bpm    Int
+  source String?
+
+  @@unique([userId, ts])
+  @@index([userId, ts])
+}
+
+model SleepSummary {
+  id             String   @id @default(cuid())
+  userId         String
+  user           User     @relation(fields: [userId], references: [id])
+  date           DateTime
+  durationMin    Int?
+  efficiency     Int?
+  stagesDeepMin  Int?     @default(0)
+  stagesLightMin Int?     @default(0)
+  stagesRemMin   Int?     @default(0)
+  stagesWakeMin  Int?     @default(0)
+  createdAt      DateTime @default(now())
+
+  @@unique([userId, date])
+  @@index([userId, date])
+}
+
+model SpO2Daily {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id])
+  date       DateTime
+  avgPercent Float?
+  minPercent Float?
+  maxPercent Float?
+  createdAt  DateTime @default(now())
+
+  @@unique([userId, date])
+  @@index([userId, date])
+}
+
+model RespiratoryRateDaily {
+  id            String   @id @default(cuid())
+  userId        String
+  user          User     @relation(fields: [userId], references: [id])
+  date          DateTime
+  breathsPerMin Float?
+  createdAt     DateTime @default(now())
+
+  @@unique([userId, date])
+  @@index([userId, date])
+}
+
+model SkinTempDaily {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  date      DateTime
+  tempC     Float?
+  createdAt DateTime @default(now())
+
+  @@unique([userId, date])
+  @@index([userId, date])
+}

@@ -1,0 +1,84 @@
+{
+  "tokens": {
+    "anon-aed89b657497135a": {
+      "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIyMzhWNTkiLCJzdWIiOiJCOExLR00iLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJzY29wZXMiOiJ3aHIgd3BybyB3c2xlIHd0ZW0gd2FjdCB3b3h5IHdyZXMiLCJleHAiOjE3NjI5OTQ3ODEsImlhdCI6MTc2Mjk2NTk4MX0.Bp2lItpmUVY3-q9P9Nl8u6FgJn_WwVZIkzk-ssFjH4E",
+      "refresh_token": "54c37c717d447886a06b6419e5a4c8e7b6cdcd59319b899fee23f60734f65724",
+      "user_id": "B8LKGM",
+      "scope": "oxygen_saturation respiratory_rate heartrate profile sleep temperature activity",
+      "token_type": "Bearer",
+      "expires_at": 1762994782
+    },
+    "anon-31a4f27e6a9380d5": {
+      "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIyMzhWNTkiLCJzdWIiOiJCOExLR00iLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJzY29wZXMiOiJ3aHIgd3BybyB3dGVtIHdzbGUgd2FjdCB3b3h5IHdyZXMiLCJleHAiOjE3NjMwNDY3MDMsImlhdCI6MTc2MzAxNzkwM30.NODMUIGJa0cgVU8h-KTw9ABwEeHrgxONux79ieyMwB0",
+      "refresh_token": "dd378b60f96b6aea7556ac5eb95575c2aa36a0d4296ba9e8cd52f89a0eda96fb",
+      "user_id": "B8LKGM",
+      "scope": "profile oxygen_saturation temperature activity heartrate respiratory_rate sleep",
+      "token_type": "Bearer",
+      "expires_at": 1763046703
+    },
+    "anon-ef750bfc843ce8ef": {
+      "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIyMzhWNTkiLCJzdWIiOiJCOExLR00iLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJzY29wZXMiOiJ3aHIgd3BybyB3dGVtIHdzbGUgd2FjdCB3b3h5IHdyZXMiLCJleHAiOjE3NjMwNDc2ODgsImlhdCI6MTc2MzAxODg4OH0.3tFsRWHi8sHZeNI4FpidOvyFuyASa3Q7cnbSp7fmT4E",
+      "refresh_token": "8c44fef4a8ebf2a668561eeb96fa35f78923451b35a05ce4775f8693de219237",
+      "user_id": "B8LKGM",
+      "scope": "profile oxygen_saturation temperature respiratory_rate activity heartrate sleep",
+      "token_type": "Bearer",
+      "expires_at": 1763047688
+    },
+    "anon-48ac2613dcbc2796": {
+      "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIyMzhWNTkiLCJzdWIiOiJCOExLR00iLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJzY29wZXMiOiJ3aHIgd3BybyB3dGVtIHdzbGUgd2FjdCB3cmVzIHdveHkiLCJleHAiOjE3NjMwNTUyOTYsImlhdCI6MTc2MzAyNjQ5Nn0._rBjYV4ZuL_RiYzzou7Z8nX5KGQRJyEiYojsfXGgiaE",
+      "refresh_token": "09c0400f1398f9bc38ec8fb1075cdc0d9dc9dbb2e72189392bcd0122df1deeaf",
+      "user_id": "B8LKGM",
+      "scope": "respiratory_rate temperature heartrate sleep activity profile oxygen_saturation",
+      "token_type": "Bearer",
+      "expires_at": 1763055296
+    },
+    "anon-4b0cd07d6e4738f1": {
+      "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIyMzhWNTkiLCJzdWIiOiJCOExLR00iLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJzY29wZXMiOiJ3aHIgd3BybyB3dGVtIHdzbGUgd2FjdCB3b3h5IHdyZXMiLCJleHAiOjE3NjMxNDExODksImlhdCI6MTc2MzExMjM4OX0.nTvyPgnwAEzGwdGjZkq32W_ad9L6qiuiU5R8Jq_deXs",
+      "refresh_token": "588e90143bd1de9c582ecef8cfa7c1ef8d4171f27125902f1beee643956e2b5e",
+      "user_id": "B8LKGM",
+      "scope": "temperature activity profile sleep oxygen_saturation respiratory_rate heartrate",
+      "token_type": "Bearer",
+      "expires_at": 1763141189
+    },
+    "anon-d1e3ef3effae2250": {
+      "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIyMzhWNTkiLCJzdWIiOiJCOExLR00iLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJzY29wZXMiOiJ3aHIgd3BybyB3dGVtIHdzbGUgd2FjdCB3cmVzIHdveHkiLCJleHAiOjE3NjM0ODM0OTIsImlhdCI6MTc2MzQ1NDY5Mn0.AIeVJ6Tmt7_xk4kAvWJnYj4En-JEaOQO2_28w8LXFxc",
+      "refresh_token": "efc18cab8ade7cce3f826a20678414e0dc922d7cf72f7c3dcf1743647f47fab8",
+      "user_id": "B8LKGM",
+      "scope": "heartrate temperature respiratory_rate profile activity sleep oxygen_saturation",
+      "token_type": "Bearer",
+      "expires_at": 1763483493
+    },
+    "anon-842a31016b9de094": {
+      "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIyMzhWNTkiLCJzdWIiOiJCOExLR00iLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJzY29wZXMiOiJ3aHIgd3BybyB3dGVtIHdzbGUgd2FjdCB3b3h5IHdyZXMiLCJleHAiOjE3NjM0OTE1NjMsImlhdCI6MTc2MzQ2Mjc2M30.vX0pnYV91YdTveX7CmGFO_npIeM1ezZGxCNOFNEECdg",
+      "refresh_token": "c3dfe00af12e87ccd572cab5e449705095032d98793bf92b5b0d2c796ce69723",
+      "user_id": "B8LKGM",
+      "scope": "oxygen_saturation temperature sleep profile respiratory_rate activity heartrate",
+      "token_type": "Bearer",
+      "expires_at": 1763491563
+    },
+    "anon-1153060032caa21d": {
+      "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIyMzhWNTkiLCJzdWIiOiJCOExLR00iLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJzY29wZXMiOiJ3aHIgd3BybyB3dGVtIHdzbGUgd2FjdCB3cmVzIHdveHkiLCJleHAiOjE3NjM1NjMxMzcsImlhdCI6MTc2MzUzNDMzN30.i_XQXYJslQpRP3rI0nbIzGJM95g1NjqFo-mQRsrfrEA",
+      "refresh_token": "9bc4ec3ce9aba8b92944e8f2dba8ed15ff6b28cf16f10fca52dd812aa9007f20",
+      "user_id": "B8LKGM",
+      "scope": "heartrate temperature sleep profile respiratory_rate oxygen_saturation activity",
+      "token_type": "Bearer",
+      "expires_at": 1763563138
+    },
+    "anon-a5f7d89da1dac17a": {
+      "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIyMzhWNTkiLCJzdWIiOiJCOExLR00iLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJzY29wZXMiOiJ3aHIgd3BybyB3dGVtIHdzbGUgd2FjdCB3b3h5IHdyZXMiLCJleHAiOjE3NjM1NzA2ODUsImlhdCI6MTc2MzU0MTg4NX0.Di1A9QYfyblUqbnmQ_8zcb4sWMHTbsiNyGqyHuZ0s5k",
+      "refresh_token": "46d78e9fa9569c8a78415da2baad4d15670e15b368000df116e41c9b41ee0f17",
+      "user_id": "B8LKGM",
+      "scope": "oxygen_saturation temperature heartrate profile sleep respiratory_rate activity",
+      "token_type": "Bearer",
+      "expires_at": 1763570685
+    },
+    "anon-c70a36b1d9784c9e": {
+      "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIyMzhWNTkiLCJzdWIiOiJCOExLR00iLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJzY29wZXMiOiJ3aHIgd3BybyB3c2xlIHd0ZW0gd2FjdCB3cmVzIHdveHkiLCJleHAiOjE3NjM1ODk0OTMsImlhdCI6MTc2MzU2MDY5M30.mTaxdGv_R5SnY875-16L7BTc-smM_AEAsl7Ebx4mVVI",
+      "refresh_token": "0e6141631531b5ce890c5175b74ea00cb8ec5970d6b8038819fd3a7a36ece321",
+      "user_id": "B8LKGM",
+      "scope": "sleep respiratory_rate temperature oxygen_saturation heartrate profile activity",
+      "token_type": "Bearer",
+      "expires_at": 1763589494
+    }
+  }
+}
